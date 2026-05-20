@@ -1,0 +1,17 @@
+import { useState } from 'react';
+
+function ProfileCard() {
+  const [show, setShow] = useState(false);
+
+  return (
+    <div className="bg-slate-800 p-6 rounded-xl text-white">
+      <img src="profile.jpg" className="rounded-full w-24" />
+      <h2 className="text-xl font-bold">山田 太郎</h2>
+      <button onClick={() => setShow(!show)} className="bg-blue-500 p-2 mt-4">
+        {show ? '閉じる' : '詳細を見る'}
+      </button>
+      {/* showがtrueの時だけ表示 */}
+      {show && <p className="mt-4">趣味：旅行、プログラミング</p>}
+    </div>
+  );
+}

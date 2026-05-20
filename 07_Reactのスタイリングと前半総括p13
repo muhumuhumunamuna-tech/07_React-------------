@@ -1,0 +1,2 @@
+// 通常は縦並び（1カラム）、タブレット以上で横並び（3カラム）にする例
+<div class="grid grid-cols-1 md:grid-cols-3">
