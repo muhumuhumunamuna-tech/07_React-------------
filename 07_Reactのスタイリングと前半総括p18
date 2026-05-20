@@ -1,9 +1,8 @@
 // 【昨日】正常に動いていたコード
-console.log("Hello World");
 
-// 【今日】間違えて書き換えてしまい、エラーが出た！
-// console.log("Hello" + undefinedVariable); 
 
-// ⇒ Gitを使っていれば、ボタン一つで「昨日」の状態へ一瞬で復旧可能！
+
+
+
 
 
